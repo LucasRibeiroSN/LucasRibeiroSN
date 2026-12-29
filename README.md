@@ -1,37 +1,18 @@
-# Lucas Ribeiro — Engenheiro de Dados Júnior
+# Oi, eu sou o Lucas
 
-Python · SQL · Apache Airflow · Docker · ETL/ELT
+Moro em Salvador e trabalho com dados. No meu estágio na Netra Tecnologia, eu cuidava de pipelines que rodavam em produção: coletar dados, tratar, carregar no banco e garantir que nada quebrasse no caminho. Mexia bastante com Python, SQL, Airflow e Docker.
 
-Engenheiro de dados em início de carreira, em Salvador-BA. Atuei como estagiário de
-Engenharia de Dados na **Netra Tecnologia** (dez/2025–dez/2026), desenvolvendo e
-mantendo pipelines ETL/ELT em produção com Python, SQL (PostgreSQL e SQL Server),
-Apache Airflow e Docker — incluindo criação de DAGs, agendamento, monitoramento e
-troubleshooting. Automatizei processos com Python, reduzindo tarefas manuais em até
-30–40%, e otimizei queries SQL com ganho de até 25–30% no tempo de processamento.
+Antes disso, estagiei em análise de dados na Compass UOL, montando relatórios e dashboards. Hoje curso Ciência da Computação à noite na UNIFACS (5º semestre) e estou procurando minha primeira vaga júnior em engenharia ou análise de dados.
 
-Antes, estagiei em Análise de Dados na **Compass UOL**, com consolidação de dados,
-dashboards e relatórios. Curso Ciência da Computação na Universidade Salvador
-(UNIFACS), 5º semestre, no período noturno.
+## O que eu uso no dia a dia
 
-## Stack
+Python e Pandas, SQL (PostgreSQL e SQL Server), Apache Airflow, Docker e Git. Também já mexi um pouco com AWS S3 e PySpark, mas ainda estou aprendendo.
 
-- **Linguagens e dados:** Python, Pandas, SQL
-- **Bancos:** PostgreSQL, SQL Server
-- **Orquestração e infraestrutura:** Apache Airflow, Docker, Git
-- **Práticas:** ETL/ELT, modelagem de dados, automação, monitoramento, tuning de SQL
-- **Familiaridade inicial:** AWS S3, PySpark
+## Projeto que estou evoluindo
 
-## Projeto em destaque
-
-- **[etl-clima-salvador](https://github.com/LucasRibeiroSN/etl-clima-salvador)** —
-  pipeline ETL de dados meteorológicos de Salvador: coleta na API Open-Meteo,
-  transformação com Pandas, carga idempotente em PostgreSQL, orquestração com
-  Airflow e ambiente reproduzível com Docker Compose.
+[etl-clima-salvador](https://github.com/LucasRibeiroSN/etl-clima-salvador) — um ETL que coleta dados de clima de Salvador de hora em hora, trata com Python e salva no PostgreSQL, com Airflow agendando tudo e Docker para rodar o ambiente. Tem testes e a documentação do passo a passo.
 
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/lucas-ribeiro-santiago
 - E-mail: lucas.rsn.13@gmail.com
-
-Buscando minha primeira posição júnior em Engenharia de Dados ou Análise de Dados —
-Salvador/BA, remoto ou com mudança. Disponibilidade imediata.
